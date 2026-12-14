@@ -1,0 +1,37 @@
+{
+  "name": "ecommerce-puro-titulos-ml",
+  "version": "1.0.3",
+  "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "mercado-livre",
+    "titulos",
+    "ecommerce",
+    "seo"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "brandColor": "#4B5DFF",
+    "capabilities": [],
+    "category": "Productivity",
+    "composerIcon": "./assets/ep-logo.png",
+    "defaultPrompt": [
+      "Otimize o título do meu anúncio no Mercado Livre.",
+      "Crie títulos para este produto a partir da descrição.",
+      "Analise este anúncio pelo link e sugira títulos melhores."
+    ],
+    "developerName": "Ecommerce Puro",
+    "displayName": "Ecommerce Puro Títulos ML",
+    "logo": "./assets/ep-logo.png",
+    "longDescription": "Cria e otimiza títulos do Mercado Livre com variantes de até 60 caracteres, análise do título atual, pesquisa de palavras-chave e orientações por categoria. Inclui os guias e as comunicações do Ecommerce Puro. APIs externas de tendências são opcionais e precisam estar conectadas para uso de dados em tempo real.",
+    "shortDescription": "Títulos para o Mercado Livre",
+    "websiteURL": "https://ecommercepuro.com.br",
+    "termsOfServiceURL": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE",
+    "privacyPolicyURL": "https://ecommercepuro.com.br/politica-de-privacidade",
+    "supportURL": "https://ecommercepuro.com.br/contato"
+  }
+}

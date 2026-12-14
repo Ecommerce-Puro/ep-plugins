@@ -1,0 +1,34 @@
+{
+  "name": "ecommerce-puro-minha-pagina-ml",
+  "version": "1.0.3",
+  "description": "Planeja a Minha Página do Mercado Livre e cria banners por marca, categoria e campanha com versões desktop e mobile.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "mercado-livre",
+    "banners",
+    "minha-pagina"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Ecommerce Puro Minha Página ML",
+    "shortDescription": "Banners e páginas para o ML",
+    "longDescription": "Organiza marcas, linhas e produtos, define a arquitetura da Minha Página e cria banners principais, secundários e de categorias. Preserva as fotos e informações reais dos produtos e os padrões de dimensão desktop e mobile. Inclui referências e script para exportação em tamanhos exatos.",
+    "developerName": "Ecommerce Puro",
+    "category": "Creativity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Quero organizar minha página do Mercado Livre e criar banners. Vou enviar marcas, produtos e fotos."
+    ],
+    "brandColor": "#4B5DFF",
+    "logo": "./assets/ep-logo.png",
+    "composerIcon": "./assets/ep-logo.png",
+    "websiteURL": "https://ecommercepuro.com.br",
+    "termsOfServiceURL": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE",
+    "privacyPolicyURL": "https://ecommercepuro.com.br/politica-de-privacidade",
+    "supportURL": "https://ecommercepuro.com.br/contato"
+  }
+}

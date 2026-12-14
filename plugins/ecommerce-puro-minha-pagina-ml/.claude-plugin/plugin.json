@@ -1,10 +1,12 @@
 {
   "name": "ecommerce-puro-minha-pagina-ml",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Planeja a Minha Página do Mercado Livre e cria banners por marca, categoria e campanha com versões desktop e mobile.",
   "author": {
     "name": "Ecommerce Puro"
   },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
   "keywords": [
     "mercado-livre",
     "banners",

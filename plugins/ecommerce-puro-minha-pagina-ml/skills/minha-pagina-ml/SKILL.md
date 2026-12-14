@@ -1,5 +1,5 @@
 ---
-name: gerador-pagina-mercado-livre
+name: minha-pagina-ml
 description: Criar planejamento visual e banners para Minha Página do Mercado Livre, com peças separadas por marca, linha, categoria e campanha. Usar quando o usuário enviar produtos, marcas, fotos, prints ou links e pedir banners principais, banners secundários, galeria de categorias, versões desktop/mobile, Black Friday, Natal ou uma estrutura visual completa da página. Deve preservar embalagens reais, evitar inventar especificações e organizar produtos sem repetição.
 ---
 

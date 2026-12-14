@@ -1,0 +1,38 @@
+{
+  "name": "ecommerce-puro-criativos-ml",
+  "version": "1.1.2",
+  "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "mercado-livre",
+    "criativos",
+    "ecommerce",
+    "imagens",
+    "personas"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Ecommerce Puro Criativos ML",
+    "shortDescription": "Criativos para Mercado Livre",
+    "longDescription": "Analisa fotos, descrição e avaliações de um produto, identifica personas e objeções, planeja o lote e gera as imagens com a ferramenta de geração de imagem da plataforma, usando as fotos do produto como referência. Inclui modos secundário, rápido e foto principal, controle de variedade visual e cinco arquivos de conhecimento. Sem geração de imagem na conversa, entrega os prompts prontos para usar em um gerador.",
+    "developerName": "Ecommerce Puro",
+    "category": "Creativity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Quero criar imagens para meu produto no Mercado Livre.",
+      "Modo rápido: vou enviar as fotos e os dados do meu produto.",
+      "Quero criar uma foto principal a partir das fotos do meu produto."
+    ],
+    "brandColor": "#4B5DFF",
+    "logo": "./assets/ep-logo.png",
+    "composerIcon": "./assets/ep-logo.png",
+    "websiteURL": "https://ecommercepuro.com.br",
+    "termsOfServiceURL": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE",
+    "privacyPolicyURL": "https://ecommercepuro.com.br/politica-de-privacidade",
+    "supportURL": "https://ecommercepuro.com.br/contato"
+  }
+}

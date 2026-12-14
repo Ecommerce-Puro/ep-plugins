@@ -1,0 +1,36 @@
+{
+  "name": "ecommerce-puro-decoracao-loja-shopee",
+  "version": "1.0.1",
+  "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "shopee",
+    "banners",
+    "decoracao-de-loja"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Ecommerce Puro Loja Shopee",
+    "shortDescription": "Banners para lojas da Shopee",
+    "longDescription": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto. Faz um briefing estratégico por nicho, tem modo rápido a partir de um criativo de referência, modo só de categorias e sugestões sazonais. Também monta o kit visual da loja para reaproveitar nas próximas campanhas. Usa a ferramenta de geração de imagem da plataforma; sem ela, entrega o prompt aprovado pronto para usar em um gerador.",
+    "developerName": "Ecommerce Puro",
+    "category": "Creativity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Me explique o que você faz",
+      "Criar banners no modo completo",
+      "Criar o kit visual da loja"
+    ],
+    "brandColor": "#4B5DFF",
+    "logo": "./assets/ep-logo.png",
+    "composerIcon": "./assets/ep-logo.png",
+    "websiteURL": "https://ecommercepuro.com.br",
+    "termsOfServiceURL": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE",
+    "privacyPolicyURL": "https://ecommercepuro.com.br/politica-de-privacidade",
+    "supportURL": "https://ecommercepuro.com.br/contato"
+  }
+}
