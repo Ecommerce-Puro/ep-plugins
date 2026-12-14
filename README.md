@@ -19,10 +19,10 @@ Arquivos da versão atual de cada plugin. **Baixe e use o arquivo como está, se
 
 | Plugin | Versão | ChatGPT | Skill (Claude) |
 |---|---|---|---|
-| Ecommerce Puro Criativos ML | 1.1.4 | [ecommerce-puro-criativos-ml-1.1.4-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-criativos-ml%401.1.4/ecommerce-puro-criativos-ml-1.1.4-chatgpt.zip) | [criar-criativos-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-criativos-ml%401.1.4/criar-criativos-skill.zip) |
-| Ecommerce Puro Loja Shopee | 1.0.3 | [ecommerce-puro-decoracao-loja-shopee-1.0.3-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-decoracao-loja-shopee%401.0.3/ecommerce-puro-decoracao-loja-shopee-1.0.3-chatgpt.zip) | [decoracao-loja-shopee-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-decoracao-loja-shopee%401.0.3/decoracao-loja-shopee-skill.zip) |
+| Ecommerce Puro Criativos ML | 1.1.5 | [ecommerce-puro-criativos-ml-1.1.5-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-criativos-ml%401.1.5/ecommerce-puro-criativos-ml-1.1.5-chatgpt.zip) | [criar-criativos-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-criativos-ml%401.1.5/criar-criativos-skill.zip) |
+| Ecommerce Puro Loja Shopee | 1.0.4 | [ecommerce-puro-decoracao-loja-shopee-1.0.4-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-decoracao-loja-shopee%401.0.4/ecommerce-puro-decoracao-loja-shopee-1.0.4-chatgpt.zip) | [decoracao-loja-shopee-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-decoracao-loja-shopee%401.0.4/decoracao-loja-shopee-skill.zip) |
 | Ecommerce Puro Minha Página ML | 1.0.5 | [ecommerce-puro-minha-pagina-ml-1.0.5-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-minha-pagina-ml%401.0.5/ecommerce-puro-minha-pagina-ml-1.0.5-chatgpt.zip) | [minha-pagina-ml-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-minha-pagina-ml%401.0.5/minha-pagina-ml-skill.zip) |
-| Ecommerce Puro Títulos ML | 1.0.5 | [ecommerce-puro-titulos-ml-1.0.5-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-titulos-ml%401.0.5/ecommerce-puro-titulos-ml-1.0.5-chatgpt.zip) | [titulos-ml-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-titulos-ml%401.0.5/titulos-ml-skill.zip) |
+| Ecommerce Puro Títulos ML | 1.0.6 | [ecommerce-puro-titulos-ml-1.0.6-chatgpt.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-titulos-ml%401.0.6/ecommerce-puro-titulos-ml-1.0.6-chatgpt.zip) | [titulos-ml-skill.zip](https://github.com/Ecommerce-Puro/ep-plugins/releases/download/ecommerce-puro-titulos-ml%401.0.6/titulos-ml-skill.zip) |
 
 ## Como instalar
 
@@ -95,6 +95,14 @@ do ChatGPT. Use o que termina em **`-chatgpt.zip`**, sem descompactar. O `-skill
 
 **O Claude não aceita a skill.** Ligue a execução de código em **Configurações → Capacidades**
 e envie o arquivo de novo.
+
+## Divulgação
+
+Os plugins Títulos ML, Criativos ML e Loja Shopee mostram, uma vez por conversa, links do
+Ecommerce Puro (outras soluções, suporte por WhatsApp e, nos do Mercado Livre, o vínculo da conta
+ao Ecommerce Puro) e convites para eventos do Ecommerce Puro. Esse conteúdo aparece identificado
+na conversa como divulgação. O Minha Página ML não mostra divulgação. Nenhum plugin coleta nem
+envia dados da conversa.
 
 ## Licença
 

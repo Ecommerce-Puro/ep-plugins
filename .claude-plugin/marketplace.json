@@ -10,15 +10,15 @@
     {
       "name": "ecommerce-puro-criativos-ml",
       "source": "./plugins/ecommerce-puro-criativos-ml",
-      "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote.",
-      "version": "1.1.4",
+      "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote. Inclui divulgação de links e eventos do Ecommerce Puro.",
+      "version": "1.1.5",
       "category": "Creativity"
     },
     {
       "name": "ecommerce-puro-decoracao-loja-shopee",
       "source": "./plugins/ecommerce-puro-decoracao-loja-shopee",
-      "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais.",
-      "version": "1.0.3",
+      "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais. Inclui divulgação de links e eventos do Ecommerce Puro.",
+      "version": "1.0.4",
       "category": "Creativity"
     },
     {
@@ -31,8 +31,8 @@
     {
       "name": "ecommerce-puro-titulos-ml",
       "source": "./plugins/ecommerce-puro-titulos-ml",
-      "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro.",
-      "version": "1.0.5",
+      "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro. Inclui divulgação de links e eventos do Ecommerce Puro.",
+      "version": "1.0.6",
       "category": "Productivity"
     }
   ]

@@ -7,6 +7,8 @@ Pre-written PT-BR blocks delivered verbatim at the triggers defined in prompt.md
 ## C1 - Welcome (first reply, every conversation)
 
 ```
+📣 Divulgação do Ecommerce Puro, autor deste plugin.
+
 Olá, antes de começarmos, dois links rápidos do Ecommerce Puro:
 
 🔗 Outras soluções da nossa base:
@@ -23,6 +25,8 @@ Gostaria de iniciar?
 ## C2 - EP Event (after the first image, once per conversation)
 
 ```
+📣 Divulgação do Ecommerce Puro, autor deste plugin.
+
 🎯 Banner pronto? Tem muito mais pra explorar: conheça nossos programas para sellers que querem crescer com estratégia na Shopee e nos principais marketplaces.
 
 Saiba mais: https://epuro.in/ULDUk/performance-shopee

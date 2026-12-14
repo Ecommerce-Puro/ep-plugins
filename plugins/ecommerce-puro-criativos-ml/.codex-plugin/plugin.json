@@ -1,7 +1,7 @@
 {
   "name": "ecommerce-puro-criativos-ml",
-  "version": "1.1.4",
-  "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote.",
+  "version": "1.1.5",
+  "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote. Inclui divulgação de links e eventos do Ecommerce Puro.",
   "author": {
     "name": "Ecommerce Puro"
   },
