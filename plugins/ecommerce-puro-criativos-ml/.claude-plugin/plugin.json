@@ -1,6 +1,6 @@
 {
   "name": "ecommerce-puro-criativos-ml",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote.",
   "author": {
     "name": "Ecommerce Puro"
@@ -14,7 +14,7 @@
     "imagens",
     "personas"
   ],
-  "icon": "./assets/ep-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Ecommerce-Puro/ep-plugins/tree/main/plugins/ecommerce-puro-criativos-ml",
   "supportUrl": "https://ecommercepuro.com.br/contato",
   "privacyPolicyUrl": "https://ecommercepuro.com.br/politica-de-privacidade",
