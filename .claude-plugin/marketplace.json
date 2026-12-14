@@ -1,0 +1,39 @@
+{
+  "name": "ep-plugins",
+  "owner": {
+    "name": "Ecommerce Puro"
+  },
+  "metadata": {
+    "description": "Plugins do Ecommerce Puro para ChatGPT, Claude e Gemini"
+  },
+  "plugins": [
+    {
+      "name": "ecommerce-puro-criativos-ml",
+      "source": "./plugins/ecommerce-puro-criativos-ml",
+      "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote.",
+      "version": "1.1.1",
+      "category": "Creativity"
+    },
+    {
+      "name": "ecommerce-puro-decoracao-loja-shopee",
+      "source": "./plugins/ecommerce-puro-decoracao-loja-shopee",
+      "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais.",
+      "version": "1.0.0",
+      "category": "Creativity"
+    },
+    {
+      "name": "ecommerce-puro-minha-pagina-ml",
+      "source": "./plugins/ecommerce-puro-minha-pagina-ml",
+      "description": "Planeja a Minha Página do Mercado Livre e cria banners por marca, categoria e campanha com versões desktop e mobile.",
+      "version": "1.0.2",
+      "category": "Creativity"
+    },
+    {
+      "name": "ecommerce-puro-titulos-ml",
+      "source": "./plugins/ecommerce-puro-titulos-ml",
+      "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro.",
+      "version": "1.0.2",
+      "category": "Productivity"
+    }
+  ]
+}

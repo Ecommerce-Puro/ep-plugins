@@ -1,0 +1,8 @@
+interface:
+  display_name: Ecommerce Puro Títulos ML
+  short_description: Otimiza títulos do Mercado Livre com pesquisa de tendências.
+  brand_color: '#4B5DFF'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

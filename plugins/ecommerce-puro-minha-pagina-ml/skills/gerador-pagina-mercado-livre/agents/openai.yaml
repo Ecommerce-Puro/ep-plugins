@@ -1,0 +1,9 @@
+interface:
+  display_name: Ecommerce Puro Minha Página ML
+  short_description: Cria banners por marca, categoria e campanha para Minha Página
+    do Mercado Livre.
+  brand_color: '#4B5DFF'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: Ecommerce Puro Loja Shopee
+  short_description: Banners para a Decoração de Loja da Shopee.
+  default_prompt: Me explique o que você faz
+  brand_color: '#4B5DFF'
+policy:
+  allow_implicit_invocation: true
