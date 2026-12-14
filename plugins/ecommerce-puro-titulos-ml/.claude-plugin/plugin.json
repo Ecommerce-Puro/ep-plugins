@@ -1,6 +1,6 @@
 {
   "name": "ecommerce-puro-titulos-ml",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro.",
   "author": {
     "name": "Ecommerce Puro"
@@ -12,5 +12,10 @@
     "titulos",
     "ecommerce",
     "seo"
-  ]
+  ],
+  "icon": "./assets/ep-logo.png",
+  "documentationUrl": "https://github.com/Ecommerce-Puro/ep-plugins/tree/main/plugins/ecommerce-puro-titulos-ml",
+  "supportUrl": "https://ecommercepuro.com.br/contato",
+  "privacyPolicyUrl": "https://ecommercepuro.com.br/politica-de-privacidade",
+  "termsOfServiceUrl": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE"
 }
