@@ -1,0 +1,20 @@
+{
+  "name": "ecommerce-puro-decoracao-loja-shopee",
+  "version": "1.0.5",
+  "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais. Inclui divulgação de links e eventos do Ecommerce Puro.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "shopee",
+    "banners",
+    "decoracao-de-loja"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Ecommerce-Puro/ep-plugins/tree/main/claude/ecommerce-puro-decoracao-loja-shopee",
+  "supportUrl": "https://ecommercepuro.com.br/contato",
+  "privacyPolicyUrl": "https://ecommercepuro.com.br/politica-de-privacidade",
+  "termsOfServiceUrl": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE"
+}

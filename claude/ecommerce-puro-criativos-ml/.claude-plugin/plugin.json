@@ -1,0 +1,22 @@
+{
+  "name": "ecommerce-puro-criativos-ml",
+  "version": "1.1.6",
+  "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote. Inclui divulgação de links e eventos do Ecommerce Puro.",
+  "author": {
+    "name": "Ecommerce Puro"
+  },
+  "homepage": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "repository": "https://github.com/Ecommerce-Puro/ep-plugins",
+  "keywords": [
+    "mercado-livre",
+    "criativos",
+    "ecommerce",
+    "imagens",
+    "personas"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Ecommerce-Puro/ep-plugins/tree/main/claude/ecommerce-puro-criativos-ml",
+  "supportUrl": "https://ecommercepuro.com.br/contato",
+  "privacyPolicyUrl": "https://ecommercepuro.com.br/politica-de-privacidade",
+  "termsOfServiceUrl": "https://github.com/Ecommerce-Puro/ep-plugins/blob/main/LICENSE"
+}

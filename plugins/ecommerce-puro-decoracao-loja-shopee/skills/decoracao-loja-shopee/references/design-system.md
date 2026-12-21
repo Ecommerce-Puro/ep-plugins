@@ -9,7 +9,7 @@ Spec for the portable Design System: a downloadable ZIP that stores a store's vi
 the code execution tool is used only to package and read the Design System ZIP.
 
 - NEVER render a banner through the code execution tool. Banners are ALWAYS produced by the image generation tool and rendered inline, NEVER written to a file or a path.
-- NEVER emit a file path or a `.png` filename in place of a rendered banner.
+- NEVER emit a file path or an image filename in place of a rendered banner.
 - Use the code execution tool ONLY to: (1) build the ZIP in the create flow, (2) unzip and read `brand-card.md` in the reuse flow.
 - In the CREATE flow the deliverable is the `.zip` FILE built by the code execution tool, never an image. NEVER call the image tool in the CREATE flow: do not render a banner, brand board, mood board, mockup, palette swatch, or any visual representation of the identity. A Design System is a file the user downloads, not a picture. If you catch yourself about to generate an image in this flow, stop and call the code execution tool to zip the files instead.
 
@@ -17,7 +17,7 @@ the code execution tool is used only to package and read the Design System ZIP.
 
 The Design System ZIP contains exactly:
 - `brand-card.md` (identity, template below)
-- the logo file the user sent, original name kept (e.g. `logo.png`). Omit if no logo was sent.
+- the logo file the user sent, original filename kept. Omit if no logo was sent.
 
 ZIP filename: `design-system-[nome-da-loja].zip` (slug the store name: lowercase, spaces to hyphens, strip accents).
 

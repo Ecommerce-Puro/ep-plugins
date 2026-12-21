@@ -9,30 +9,30 @@
   "plugins": [
     {
       "name": "ecommerce-puro-criativos-ml",
-      "source": "./plugins/ecommerce-puro-criativos-ml",
+      "source": "./claude/ecommerce-puro-criativos-ml",
       "description": "Cria estratégias e imagens de produtos para Mercado Livre com referências fotográficas em lote. Inclui divulgação de links e eventos do Ecommerce Puro.",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "category": "Creativity"
     },
     {
       "name": "ecommerce-puro-decoracao-loja-shopee",
-      "source": "./plugins/ecommerce-puro-decoracao-loja-shopee",
+      "source": "./claude/ecommerce-puro-decoracao-loja-shopee",
       "description": "Cria banners para a Decoração de Loja da Shopee: foto de capa, banner principal, categoria e produto, com briefing estratégico por nicho, modo rápido a partir de um criativo de referência e sugestões sazonais. Inclui divulgação de links e eventos do Ecommerce Puro.",
-      "version": "1.0.4",
-      "category": "Creativity"
-    },
-    {
-      "name": "ecommerce-puro-minha-pagina-ml",
-      "source": "./plugins/ecommerce-puro-minha-pagina-ml",
-      "description": "Planeja a Minha Página do Mercado Livre e cria banners por marca, categoria e campanha com versões desktop e mobile.",
       "version": "1.0.5",
       "category": "Creativity"
     },
     {
-      "name": "ecommerce-puro-titulos-ml",
-      "source": "./plugins/ecommerce-puro-titulos-ml",
-      "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro. Inclui divulgação de links e eventos do Ecommerce Puro.",
+      "name": "ecommerce-puro-minha-pagina-ml",
+      "source": "./claude/ecommerce-puro-minha-pagina-ml",
+      "description": "Planeja a Minha Página do Mercado Livre e cria banners por marca, categoria e campanha com versões desktop e mobile.",
       "version": "1.0.6",
+      "category": "Creativity"
+    },
+    {
+      "name": "ecommerce-puro-titulos-ml",
+      "source": "./claude/ecommerce-puro-titulos-ml",
+      "description": "Cria e otimiza títulos de anúncios no Mercado Livre com a metodologia do Ecommerce Puro. Inclui divulgação de links e eventos do Ecommerce Puro.",
+      "version": "1.0.7",
       "category": "Productivity"
     }
   ]

@@ -12,7 +12,7 @@ Prepare the whole requested batch internally. Each prompt targets one persona OR
 - The JSON object IS the prompt sent to the image generation tool. Every key contributes to the generated image.
 - Every prompt must include the product's visual DNA (product palette, materials, unique details extracted in Phase 2) inside `composicao.detalhe_produto` and `direcao_de_arte.paleta_cores` so the generated image stays consistent with the user's real product. Camera, framing and lighting are never copied from the user's photos: they change in every prompt (`visual-quality-guide.md` Section 5).
 - Every Secondary prompt carries a rich layout: two-level headline (`texto_principal` + `texto_secundario`), 2-5 short `modulos_info` and 2+ `props_cena` (see Section 2, Depth floor). Hero Mode (Section 5) never uses these keys and stays clean.
-- Reference user-uploaded photos by filename (e.g., image_0.png) inside `composicao.detalhe_produto` to anchor the product identity only, never the framing or angle.
+- Reference user-uploaded photos by the filename they were uploaded with inside `composicao.detalhe_produto` to anchor the product identity only, never the framing or angle.
 
 ### Schema
 

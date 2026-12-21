@@ -67,7 +67,7 @@ For unknown or local brands (generic ML sellers, white-label products, small con
 The title is one of several ranking factors. The algorithm also considers:
 - **Complete technical sheet** — filling 100% of fields enables search filters
 - **Image quality** — 1200x1200px, multiple angles, real photos
-- **Image filenames** — indexed (e.g., "smartphone-samsung-s23-preto.jpg")
+- **Image filenames** — indexed (e.g., an image file named after the product, like "smartphone-samsung-s23-preto")
 - **Q&A on the listing** — adds indexable keywords
 - **Seller reputation** — green thermometer improves position
 - **Sales history and conversion rate** — listings with sales rank higher
